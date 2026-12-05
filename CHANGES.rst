@@ -1,6 +1,12 @@
 v(next)
 -------
 
+* Added :mod:`cherrypy.lib.search`, an in-memory site search index
+  that scans a directory of pages once in the background, shares one
+  result set across worker threads, reconciles added, edited and
+  deleted pages on refresh, skips individual pages that fail to
+  decode, and matches case-insensitively requiring every query term.
+
 * Dropped support for Python 3.6, 3.7 and 3.8
   -- by :user:`webknjaz`.
 
