@@ -55,3 +55,8 @@ out/
 
 # Editor-based Rest Client
 .idea/httpRequests
+
+# site_release local runtime stores and demo artifacts
+/.site-release-store/
+/site-release-data/
+/sr-demo-*/
