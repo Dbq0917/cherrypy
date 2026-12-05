@@ -55,3 +55,6 @@ out/
 
 # Editor-based Rest Client
 .idea/httpRequests
+
+# product_pagination demo runtime: snapshot/session batch journals
+/.product_pagination_cache/
